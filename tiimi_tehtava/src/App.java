@@ -16,5 +16,15 @@ public class App {
 
         //tahan alle sitten muiden tiimin jasenien vastaavat koodit
 
+       
+        String th = "";
+        //lisatty String muuttuja "th", jonka arvo on tyhja
+
+        th = "Toni Huuhtola";
+        //muuttujalle "th" on asetettu arvo
+
+        System.out.println(th);
+        //tulostaa muuttujan "th" arvon
+
     }
 }
