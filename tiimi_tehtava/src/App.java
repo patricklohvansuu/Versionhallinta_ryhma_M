@@ -3,7 +3,7 @@ public class App {
         
         String pl = "";
 
-        //lisätty String-muotoinen muuttuja "pl", jonka arvo on asetettu tyhjäksi
+        //lisatty String-muotoinen muuttuja "pl", jonka arvo on asetettu tyhjaksi
 
         pl = "Patrick Lohvansuu";
 
@@ -14,7 +14,7 @@ public class App {
         //tulostaa muuttujan "pl" arvon
 
 
-        //tähän alle sitten muiden tiimin jäsenien vastaavat koodit
+        //tahan alle sitten muiden tiimin jasenien vastaavat koodit
 
     }
 }
