@@ -26,5 +26,14 @@ public class App {
         System.out.println(th);
         //tulostaa muuttujan "th" arvon
 
+
+        String kp = "";
+        //lisatty String muuttuja "kp"
+
+        kp = "Katri Peltonen";
+        //muuttujan "kp" arvo asetettu
+
+        System.out.println(kp);
+        //tulostaa muuttujan "kp" arvon
     }
 }
